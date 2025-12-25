@@ -1,0 +1,9 @@
+* simple-flow-dispatcher
+
+Trivial dispatcher for cl-flow system.
+
+|---------+--------------------------------------------------------------|
+| source  | git:https://github.com/borodust/simple-flow-dispatcher.git |
+| commit  | d0bfe00                                                      |
+| systems | simple-flow-dispatcher                                       |
+|---------+--------------------------------------------------------------|
